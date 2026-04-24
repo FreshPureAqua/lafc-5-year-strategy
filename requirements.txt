@@ -1,0 +1,9 @@
+# LAFC analysis pipeline — Python stack
+# Note: We use `notebook` (classic Jupyter UI) instead of the `jupyter` metapackage
+# because JupyterLab’s widget bundles can hit Windows MAX_PATH limits in deep folders.
+pandas>=2.0.0
+openpyxl>=3.1.0
+notebook>=6.5.0,<7
+ipykernel>=6.0.0
+matplotlib>=3.7.0
+seaborn>=0.13.0

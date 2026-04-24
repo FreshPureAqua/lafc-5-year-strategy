@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data (keep local; don't publish)
+01_Data/
+
+# Generated outputs (keep local; regenerate via scripts)
+02_Analysis/outputs/*.csv
+
